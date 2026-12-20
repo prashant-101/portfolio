@@ -6,7 +6,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-     "sync:timeline": "tsx scripts/syncTimeline.ts",
+    "sync:timeline": "tsx scripts/syncTimeline.ts",
     "import-data": "node scripts/importData.mjs"
   },
   "dependencies": {
@@ -16,6 +16,7 @@
     "gsap": "^3.15.1",
     "mammoth": "^1.13.1",
     "mongodb": "^7.10.1",
+    "mongoose": "^9.13.6",
     "next": "15.1.6",
     "react": "19.0.0",
     "react-dom": "19.0.0",
