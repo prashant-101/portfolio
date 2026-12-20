@@ -1,0 +1,210 @@
+{
+  "timeline": [
+    {
+      "id": "T001",
+      "slug": "provincial-science-fair",
+      "title": "Provincial Science Fair",
+      "subtitle": "Participant",
+      "year": "2023",
+      "date": "2023-08-15",
+      "category": "Science Fair",
+      "shortDescription": "Participated in an Provincial-Science-Fair",
+      "docxUrl": "/images/projects/deskimon.docx",
+      "coverImage": "/images/class9/provincial_Science_exbitions.jpg",
+      "gallery": [
+        "/images/class9/exhibition2.jpg",
+        "/images/class9/provincial_Science_exbitions.jpg",
+        "/images/class9/provincial_Science_exbitions4.jpg",
+        "/images/class9/provincial_Science_exbitions3.jpg",
+        "/images/class9/science_exbhet.jpg"
+      ],
+      "featured": true,
+      "order": 1,
+      "published": true,
+      "githubUrl": ""
+    }, {
+      "id": "T002",
+      "slug": "science-fair",
+      "title": "Science Fair",
+      "subtitle": "Winner",
+      "year": "2023",
+      "date": "2023-08-15",
+      "category": "Science Fair",
+      "shortDescription": "1st prize winner in  Science Fair organized by the Bharatpur Metropolitan City.",
+       "docxUrl": "/images/projects/deskimon.docx",
+      "coverImage": "/images/class10/science exb.jpg",
+      "gallery": [
+        "/images/class10/classs10.jpg",
+        "/images/class10/clss10.jpg",
+        "/images/class10/science exb.jpg"
+      ],
+      "featured": true,
+      "order": 1,
+      "published": true,
+      "githubUrl": ""
+    }, {
+      "id": "T003",
+      "slug": "codefest",
+      "title": "CodeFest",
+      "subtitle": "Ideathon",
+      "year": "2025",
+      "date": "2025-11-09",
+      "category": "Hackathon",
+      "shortDescription": "Participated in a CodeFest Ideathon.",
+      "docxUrl": "/images/projects/deskimon.docx",
+      "coverImage": "/images/Nov.jpg",
+      "gallery": [
+        "/images/Nov.jpg"
+      ],
+      "featured": true,
+      "order": 1,
+      "published": true,
+      "githubUrl": ""
+    },
+     {
+      "id": "T004",
+      "slug": "ai-for-good",
+      "title": "Ai_for_Good",
+      "subtitle": "Robotics",
+      "year": "2025",
+      "date": "2025-06-08",
+      "category": "Robotics",
+      "shortDescription": "Participated in RRobotics competition.",
+     "docxUrl": "/images/projects/deskimon.docx",
+      "coverImage": "/images/Ai_for_Good/theme1.jpg",
+      "gallery": [
+        "/images/Ai_for_Good/team.jpg",
+        
+         "/images/Ai_for_Good/theme1.jpg",
+         "/images/Ai_for_Good/theme3.jpg",
+        "/images/Ai_for_Good/theme2.jpg",
+        "/images/Ai_for_Good/middle.jpg"
+
+
+      ],
+      "featured": true,
+      "order": 1,
+      "published": true,
+      "githubUrl": ""
+    }, {
+      "id": "T005",
+      "slug": "workshop-mentoring",
+      "title": "IT Fest",
+      "subtitle": "Coordinator and Mentor for Workshop",
+      "year": "2025",
+      "date": "2025-08-15",
+      "category": "Robotics",
+      "shortDescription": "Founded the Robotics Club and organized workshops for students.",
+      "docxUrl": "/images/projects/deskimon.docx",
+      "coverImage": "/images/Workshop/1797349689229.jpg",
+      "gallery": [
+        "/images/CLUB/club2.jpg",
+
+        "/images/Workshop/1797349689229.jpg",
+                "/images/Workshop/1797349696958.jpg",
+                "/images/Workshop/1797349700817 (1).jpg",
+              
+                "/images/Workshop/work.jpg",
+                "/images/Workshop/w1.jpg",
+                "/images/Workshop/w2.jpg"
+
+      ],
+      "featured": true,
+      "order": 1,
+      "published": true,
+      "githubUrl": ""
+    }, {
+      "id": "T006",
+      "slug": "pubg-hackathon",
+      "title": "PUBG Hackathon",
+      "subtitle": "Grand Winner",
+      "year": "2025",
+      "date": "2025-08-15",
+      "category": "Hackathon",
+      "shortDescription": "Overall Grand Winner Of PUBG Hackathon.",
+       "docxUrl": "/images/JHAPA/DAJ.docx",
+      "coverImage": "/images/JHAPA/1st.jpg",
+      "gallery": [
+        "/images/JHAPA/PUBG.png",
+        "/images/JHAPA/champ.png",
+        
+        
+        "/images/JHAPA/2nd.jpg",
+        "/images/JHAPA/3rd.jpg",
+        "/images/JHAPA/5th.png",
+        
+        "/images/JHAPA/4th.jpg"
+
+
+      ],
+      "featured": true,
+      "order": 1,
+      "published": true,
+      "githubUrl": ""
+    }, {
+      "id": "T007",
+      "slug": "cyberutsav-hackathon",
+      "title": "CyberUtsav Hackathon",
+      "subtitle": "1st runners up",
+      "year": "2025",
+      "date": "2025-09-09",
+      "category": "Hackathon",
+      "shortDescription": "1st runners up in CyberUtsav Hackathon.",
+      "docxUrl": "/images/projects/deskimon.docx",
+      "coverImage": "/images/september.jpg",
+      "gallery": ["/images/september.jpg"
+
+      ],
+      "featured": true,
+      "order": 1,
+      "published": true,
+      "githubUrl": ""
+    }, {
+      "id": "T008",
+      "slug": "nepathon",
+      "title": "NePathon",
+      "subtitle": "Open Innovation Award Winner",
+      "year": "2025",
+      "date": "2025-08-15",
+      "category": "Hackathon",
+      "shortDescription": "Participated in an open innovation hackathon.",
+      "docxUrl": "/images/Butwal/Nepathon.docx",
+      "coverImage": "/images/Butwal/priz.jpg",
+      "gallery": [
+        "/images/Butwal/but.jpg",
+        "/images/Butwal/1797364780302.jpg",
+        "/images/Butwal/IMG_20260323_001113.jpg",   
+             "/images/Butwal/IMG-20261013-WA0015 (1).jpg"
+      ],
+      "featured": true,
+      "order": 1,
+      "published": true,
+      "githubUrl": ""
+    }, {
+      "id": "T009",
+      "slug": "cyber-fest",
+      "title": "CyberFest",
+      "subtitle": "2nd runners up",
+      "year": "2025",
+      "date": "2025-08-15",
+      "category": "cybersecurity and Robotics",
+      "shortDescription": "2nd runnerup in CyberFest from overall competition.",
+      "docxUrl": "/images/Ankurum/Ankurum Cyber fest.docx",
+      "coverImage": "/images/Ankurum/Ankurum4.jpg",
+      "gallery": [
+        "/images/Ankurum/Ankurum2.jpg",
+        "/images/Ankurum/Ankurum4.jpg",
+        "/images/Ankurum/Ankurum1.jpg",
+                "/images/Ankurum/1000036572.jpg",
+        "/images/Ankurum/1000036573.jpg",
+                "/images/Ankurum/1000036573.jpg"
+        
+
+      ],
+      "featured": true,
+      "order": 1,
+      "published": true,
+      "githubUrl": ""
+    }
+  ]
+}

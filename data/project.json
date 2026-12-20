@@ -1,0 +1,124 @@
+{
+  "projects": [
+     {
+      "id": "P001",
+      "slug": "deskimon",
+      "title": "Deskimon",
+      "subtitle": "Smart Desk Management System",
+      "year": "2026",
+      "category": "Hardware & Innovation",
+      "shortDescription": "An IoT-based smart desk buddy .",
+      "docxUrl": "/images/projects/deskimon.docx",
+      "coverImage": "/images/Project/whole.jpg",
+      "gallery": [
+        "/images/Project/pro.jpg",
+        "/images/Project/menu.jpg",
+        "/images/Project/pomo.jpg",
+        "/images/Project/bg.jpg",
+        "/images/Project/whole.jpg"
+      ],
+      "technologies": [
+        "ESP32", 
+        "LoRa",
+        "G901A Tft Display",
+        "Bitmap imaging "
+      ],
+      "githubUrl": "",
+      "liveUrl": "",
+      "featured": true,
+      "order": 1,
+      "status": "under development",
+      "published": true
+    },
+     {
+      "id": "P002",
+      "slug": "flight-controller",
+      "title": "Flight Controller",
+      "subtitle": "Drone Navigation System",
+      "year": "2026",
+      "category": "Hardware & Innovation",
+      "shortDescription": "An IoT-based drone navigation system.",
+      "docxUrl": "/images/projects/flight-controller.docx",
+      "coverImage": "/images/Project/droneFlightcontroller.jpg",
+      "gallery": [
+        "/images/Project/droneFlightcontroller.jpg"
+      ],
+      "technologies": [
+        "ESP32",
+        "LoRa",
+        "Nrf24l01",
+        "MPU6050"
+      ],
+      "githubUrl": "",
+      "liveUrl": "",
+      "featured": true,
+      "order": 1,
+      "status": "under development",
+      "published": true
+    },
+    {
+      "id": "P003",
+      "slug": "internet-radio",
+      "title": "Internet Radio",
+      "subtitle": "Streaming Audio System",
+      "year": "2026",
+      "category": "Hardware & Innovation",
+      "shortDescription": "An IoT-based streaming audio system.",
+      "docxUrl": "/images/Project/radio.docx",
+      "coverImage": "/images/Project/Radio.jpg",
+      "gallery": [
+        "/images/Project/Radio.jpg"
+      ],
+      "technologies": [
+        "Nrf24l01",
+        "Arduino Nano",
+        "MPU6050",
+        "Multiwii"
+        
+      ],
+      "githubUrl": "",
+      "liveUrl": "",
+      "featured": true,
+      "order": 1,
+      "status": "Deployed",
+      "published": true
+    }, 
+    {
+      "id": "P004",
+      "slug": "endangered-wildlife-tracker",
+      "title": "Wildlife Tracker",
+      "subtitle": "Endangered Species Directory",
+      "year": "2026",
+      "category": "DATA And Software",
+      "shortDescription": "A Directory of Endangered Species",
+      "docxUrl": "/images/Project/COSOG/COSOG.docx",
+      "coverImage": "/images/Project/COSOG/0.png",
+      "gallery": [
+       "/images/Project/COSOG/0.png",
+        "/images/Project/COSOG/1.png",
+        "/images/Project/COSOG/2.png",
+        "/images/Project/COSOG/3.png",
+        "/images/Project/COSOG/4.png",
+        "/images/Project/COSOG/5.png",
+        "/images/Project/COSOG/6.png",
+        "/images/Project/COSOG/7.png"
+      ],
+      "technologies": [
+        "Nextjs",
+        "MongoDB",
+        "OSM",
+        "Leaflet"
+      ],
+      "githubUrl": "",
+      "liveUrl": "",
+      "featured": true,
+      "order": 1,
+      "status": " Deployed",
+      "published": true
+    }
+  ]
+}
+
+
+
+

@@ -1,0 +1,33 @@
+{
+  "name": "prashant-subedi-portfolio",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+     "sync:timeline": "tsx scripts/syncTimeline.ts",
+    "import-data": "node scripts/importData.mjs"
+  },
+  "dependencies": {
+    "@studio-freight/lenis": "^1.0.42",
+    "dotenv": "^18.0.10",
+    "framer-motion": "^15.0.3",
+    "gsap": "^3.15.1",
+    "mammoth": "^1.13.1",
+    "mongodb": "^7.10.1",
+    "next": "15.1.6",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "sanitize-html": "^2.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.7",
+    "@types/react": "^19.0.3",
+    "@types/react-dom": "^19.0.2",
+    "@types/sanitize-html": "^2.16.2",
+    "sass": "^1.109.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.7.3"
+  }
+}

@@ -1,0 +1,6 @@
+Developed a Wi-Fi-enabled internet radio using ESP32 and Arduino C++, 
+capable of streaming five live radio stations, including Kalika FM,
+ Hits FM, Kantipur FM, Radio Nepal, and BBC Nepali. 
+ Integrated a MAX98357A amplifier through the I2S protocol for digital audio output,
+a push button for station switching, and an analog potentiometer for real-time volume adjustment.
+Implemented software debouncing, click-lockout logic, and continuous audio processing for reliable operation.
