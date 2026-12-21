@@ -1,5 +1,64 @@
 {
   "projects": [
+    {
+      "id": "P001",
+      "slug": "pragya-path",
+      "title": "pragya-path",
+      "subtitle": "Smart Vehicle Management System",
+      "year": "2026",
+      "category": "Hardware & Innovation",
+      "shortDescription": "Project developed under 48 hour hackathon in Nepathon which was awarded with open Innovation Award.",
+      "docxUrl": "/images/projects/deskimon.docx",
+      "coverImage": "/images/Butwal/IMG-20261013-WA0015 (1).jpg",
+      "gallery": [
+        "/images/Project/pro.jpg",
+        "/images/Project/menu.jpg",
+        "/images/Project/pomo.jpg",
+        "/images/Project/bg.jpg",
+        "/images/Project/whole.jpg"
+      ],
+      "technologies": [
+        "ESP32", 
+        "LoRa",
+        "MPU6050",
+        "GPS Module",
+        "MQtt smoke sensor ",
+        "leaflet.js"
+      ],
+      "githubUrl": "",
+      "liveUrl": "",
+      "featured": true,
+      "order": 1,
+      "status": " developed under48 hour ",
+      "published": true
+    },
+    {
+      "id": "P001",
+      "slug": "sursetu",
+      "title": "sursetu",
+      "subtitle": " Wireless data transfer mechanism that shares realtime gps coordinates  to plot realtime map",
+      "year": "2026",
+      "category": "Hardware & Innovation",
+      "shortDescription": "Grand Winner Project IN PUBG hackathon  from 60 teams .",
+      "docxUrl": "/images/projects/deskimon.docx",
+      "coverImage": "/images/Project/whole.jpg",
+      "gallery": [
+        "/images/JHAPA/4th.jpg"
+      ],
+      "technologies": [
+        "ESP32", 
+        "LoRa",
+        "GPS module",
+        "OSM ",
+        "Leaflet.js"
+      ],
+      "githubUrl": "",
+      "liveUrl": "",
+      "featured": true,
+      "order": 1,
+      "status": "under development",
+      "published": true
+    },
      {
       "id": "P001",
       "slug": "deskimon",

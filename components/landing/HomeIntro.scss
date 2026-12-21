@@ -127,11 +127,7 @@
     object-position: center top;
     filter: grayscale(100%);
     z-index: 1;
-    mask-image: linear-gradient(
-      to bottom,
-      black 75%,
-      transparent 100%
-    );
+   
   }
 
   .imageAccent {
