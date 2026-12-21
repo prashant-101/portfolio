@@ -6,7 +6,7 @@
       "title": "pragya-path",
       "subtitle": "Smart Vehicle Management System",
       "year": "2026",
-      "category": "Hardware & Innovation",
+      "category": "Hardware & Innovations",
       "shortDescription": "Project developed under 48 hour hackathon in Nepathon which was awarded with open Innovation Award.",
       "docxUrl": "/images/projects/deskimon.docx",
       "coverImage": "/images/Butwal/IMG-20261013-WA0015 (1).jpg",
@@ -33,7 +33,7 @@
       "published": true
     },
     {
-      "id": "P001",
+      "id": "P002",
       "slug": "sursetu",
       "title": "sursetu",
       "subtitle": " Wireless data transfer mechanism that shares realtime gps coordinates  to plot realtime map",
@@ -60,7 +60,7 @@
       "published": true
     },
      {
-      "id": "P001",
+      "id": "P003",
       "slug": "deskimon",
       "title": "Deskimon",
       "subtitle": "Smart Desk Management System",
@@ -90,7 +90,7 @@
       "published": true
     },
      {
-      "id": "P002",
+      "id": "P004",
       "slug": "flight-controller",
       "title": "Flight Controller",
       "subtitle": "Drone Navigation System",
@@ -116,7 +116,7 @@
       "published": true
     },
     {
-      "id": "P003",
+      "id": "P005",
       "slug": "internet-radio",
       "title": "Internet Radio",
       "subtitle": "Streaming Audio System",
@@ -143,7 +143,7 @@
       "published": true
     }, 
     {
-      "id": "P004",
+      "id": "P006",
       "slug": "endangered-wildlife-tracker",
       "title": "Wildlife Tracker",
       "subtitle": "Endangered Species Directory",
